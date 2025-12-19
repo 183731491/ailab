@@ -20,7 +20,7 @@ cache_mode=1
 # #可调区间：(0.75,1.3)，默认为1不调整
 alpha=1
 #超分模式，视频or图像文件夹
-mode="image"#video#image
+mode = "video"  # video image
 ############################################
 #################超图像设置#################
 ############################################
@@ -32,8 +32,8 @@ output_dir="output_dir"#超分图像输出路径
 ############################################
 #################超视频设置#################
 
-inp_path=r"C:\Users\liujing\Desktop\Z\input.mov"
-opt_path=r"C:\Users\liujing\Desktop\Z\output.mp4"
+inp_path = r"/mnt/e/OneDrive/Documents/Pictures/Arc/.acg/1 鬼灭之刃 立志篇（2019）1080P 内嵌中字 全26集/02.mp4"
+opt_path = r"/mnt/e/OneDrive/Documents/Pictures/Arc/.acg/1 鬼灭之刃 立志篇（2019）1080P 内嵌中字 全26集/02_RealCUGAN.mp4"
 #线程数：量力而行，填小了利用率低，填大了爆显存
 nt=2
 #显卡数

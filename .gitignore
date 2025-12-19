@@ -1,0 +1,7 @@
+.venv
+.vscode
+*.log
+**/*/__pycache__
+*.pyc
+
+Real-CUGAN/weights_v3/

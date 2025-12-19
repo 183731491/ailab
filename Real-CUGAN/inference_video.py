@@ -3,7 +3,7 @@ from random import uniform
 from multiprocessing import Queue
 import multiprocessing
 from moviepy.video.io.ffmpeg_writer import FFMPEG_VideoWriter
-from moviepy.editor import VideoFileClip
+from moviepy import VideoFileClip
 from upcunet_v3 import RealWaifuUpScaler
 from time import time as ttime,sleep
 class UpScalerMT(threading.Thread):
@@ -57,7 +57,7 @@ class VideoRealWaifuUpScaler(object):
         objVideoreader = VideoFileClip(filename=inp_path)
         w,h=objVideoreader.reader.size
         fps=objVideoreader.reader.fps
-        total_frame=objVideoreader.reader.nframes
+        total_frame=objVideoreader.reader.n_frames
         if_audio=objVideoreader.audio
         if(if_audio):
             tmp_audio_path="%s.m4a"%inp_path
@@ -109,8 +109,8 @@ class VideoRealWaifuUpScaler(object):
         print(inp_path,"done,time cost:",t1 - t0)
 
 if __name__ == '__main__':
-    from config import half, model_path2, model_path3, model_path4, tile, scale, device, encode_params, p_sleep, decode_sleep, nt, n_gpu,cache_mode,alpha
-    inp_path = "432126871-clip6s.mp4"
-    opt_path = "432126871-clip6s-2x.mp4"
+    from config import half, model_path2, model_path3, model_path4, tile, scale, device, encode_params, p_sleep, decode_sleep, nt, n_gpu,cache_mode,alpha, inp_path, opt_path
+    inp_path = inp_path
+    opt_path = opt_path
     video_upscaler=VideoRealWaifuUpScaler(nt,n_gpu,scale,half,tile,cache_mode,alpha,p_sleep,decode_sleep,encode_params)
     video_upscaler(inp_path,opt_path)

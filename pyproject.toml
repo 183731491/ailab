@@ -1,0 +1,16 @@
+[project]
+name = "ailab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "moviepy>=2.2.1",
+    "opencv-python>=4.12.0.88",
+    "pyautogui>=0.9.54",
+    "pygetwindow>=0.0.9",
+    "torch",
+]
+
+[tool.uv.sources]
+torch = { url = "https://download.pytorch.org/whl/cu128/torch-2.7.1%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl" }
